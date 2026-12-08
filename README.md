@@ -1,3 +1,3 @@
 # ctf-writeups
 
-- [Crumb Trail — TUCTF 2026](./crumb-trail-writeup.md)
+- [Crumb Trail — TUCTF 2026](./TUCTF/crumb-trail-writeup.md)
